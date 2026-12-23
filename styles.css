@@ -1,0 +1,98 @@
+th {
+  padding: 5px 5px 5px 5px;
+}
+
+td {
+  padding: 5px 5px 5px 5px;
+}
+
+:root {
+  --bg-canvas: #f6f4ef;
+  --surface: #ffffff;
+  --surface-subtle: #fbfaf7;
+  --ink: #18181b;
+  --muted: #52525b;
+  --border: #e4e1d8;
+  --accent: #a6192e;
+  --accent-soft: #fdf2f4;
+  --gold: #b48327;
+}
+
+body {
+  background: var(--bg-canvas);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.shop-container {
+  max-width: 1140px;
+}
+
+.shop-header {
+  background: linear-gradient(135deg, #271318 0%, #5c1623 100%);
+  color: #fff;
+  border-radius: 1.25rem;
+}
+
+.shop-logo {
+  height: 112px;
+  width: auto;
+  object-fit: contain;
+}
+
+.surface-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.05);
+}
+
+.flash-banner {
+  background: var(--surface);
+  border: 1px solid rgba(180, 131, 39, 0.45);
+  border-left: 5px solid var(--gold);
+  border-radius: 1rem;
+}
+
+.flash-image {
+  height: 150px;
+  width: auto;
+  object-fit: cover;
+}
+
+.badge-sale {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.order-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+
+.table thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  background: var(--surface-subtle);
+  border-bottom-width: 1px;
+  white-space: nowrap;
+}
+
+.btn-badger {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: #861224;
+  --bs-btn-hover-border-color: #861224;
+  --bs-btn-color: #fff;
+}
+
+.shop-toast-container {
+  z-index: 1090;
+}

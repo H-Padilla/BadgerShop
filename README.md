@@ -1,3 +1,4 @@
-# BadgerShop
+[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-f059dc9a6f8d3a56e377f745f24479a46679e63a5d9fe6f495e02850cd0d8118.svg)](https://classroom.github.com/online_ide?assignment_repo_id=7019240&assignment_repo_type=AssignmentRepo)
+# Homework: JavaScript **β**
 
-Old project created in school, and I went ahead and updated aspects and made the project more modern by adding a hidden cart that is viewable when clicking on the cart button. Currently working on ways to make the website more accessible.
+Please refer to the Canvas Assignment and Google Doc for instructions on this assignment.
